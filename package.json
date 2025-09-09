@@ -16,7 +16,7 @@
     "postcss": "^8.5.6",
     "tailwindcss": "^3.4.17",
     "typescript": "~5.8.3",
-    "vite": "^7.1.0"
+    "vite": "^7.1.5"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.1",
